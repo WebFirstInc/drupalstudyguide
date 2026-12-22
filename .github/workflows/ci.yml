@@ -24,7 +24,7 @@ jobs:
 
     strategy:
       matrix:
-        node: [20.x, 21.x]
+        node: [20.x, 22.x, 24.x]
 
     steps:
       - name: 🛎️ Checkout
